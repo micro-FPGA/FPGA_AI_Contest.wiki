@@ -1,4 +1,4 @@
-You have an cool idea but have not the capabilities and/or time to make it true? Then register it as an idea at [ideaREG](https://github.com/micro-FPGA/ideaREG)
+You have an cool FPGA/AI related idea but have not the capabilities and/or time to make it true? Then register it as an idea at [ideaREG](https://github.com/micro-FPGA/ideaREG)
 
 Some other participant may take your idea and just do it, so your idea (dream) my come true without you doing it.
 
