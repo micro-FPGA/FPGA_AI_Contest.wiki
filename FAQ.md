@@ -16,4 +16,4 @@ A: No purchase needed, reports. documentation and simulation results are suffici
 
 Q: Do I get extra points if my design actually works on real FPGA board?
 
-A: Yes. Some jury member will try your bitstream on some FPGA board, see wiki for supported boards.
+A: Yes. Some jury member will try your bitstream on some FPGA board, see [wiki](https://github.com/micro-FPGA/FPGA_AI_Contest/wiki/Boards) for supported boards.
