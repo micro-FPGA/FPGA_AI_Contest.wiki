@@ -1,1 +1,1 @@
-x
+Participation is possible individually or as a team up to 5 persons.
