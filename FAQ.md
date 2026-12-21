@@ -4,12 +4,16 @@ A: No, but you get extra points if you use it.
 
 Q: Do I have to create GitHub account and repository?
 
-A: No, if you prefer you can create on distribution archieve and give us a download link before the final deadline.
+A: No, if you prefer you can create a distribution archieve and give us a download link before the final deadline.
 
 Q: Do I have to use an FPGA?
 
-A: Well, yes that's the point of the competition.
+A: Well, yes that's the point of the competition. It has to-do something with an FPGA.
 
 Q: Do I have to buy something or use paid tools to win?
 
-A: No purchase necerrary, reports. documentation and simulation results is sufficient.
+A: No purchase needed, reports. documentation and simulation results are sufficient.
+
+Q: Do I get extra points if my design actually works on real FPGA board?
+
+A: Yes. Some jury member will try your bitstream on some FPGA boards, see wiki for supported boards.
