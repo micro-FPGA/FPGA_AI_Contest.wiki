@@ -8,6 +8,6 @@ For the contest entries different licenses can be used, focus is on permissive o
 * Software tools and utilities: MIT 
 * U-boot/Linux related files: GPL
 
-If you want to use other License, please open a Discussion and describe your use case and desired license.
+If you want to use other license, please open a Discussion and describe your use case and desired license.
 
 All source files submitted should include copyright header with the License identifier.
