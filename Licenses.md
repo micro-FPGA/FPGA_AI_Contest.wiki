@@ -4,7 +4,8 @@ For the contest entries different licenses can be used, focus is on permissive o
 
 * FPGA source code: MIT or Apache-2
 * SCH/PCB design: MIT or CERN-OHL-P
-* Documentation: OLL (Open Love License) or MIT 
+* Documentation: OLL (Open Love License) or MIT
+* Software tools and utilities: MIT 
 * U-boot/Linux related files: GPL
 
 If you want to use other License, please open a Discussion and describe your use case and desired license.
