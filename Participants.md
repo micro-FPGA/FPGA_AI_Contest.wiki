@@ -1,1 +1,1 @@
-Participation is possible individually or as a team up to 5 persons.
+Participation is possible individually or as a team up to 5 persons. At least one person in team must be above 18 years old.
