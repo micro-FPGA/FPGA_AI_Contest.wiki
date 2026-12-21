@@ -1,0 +1,9 @@
+All content in this GitHub repo is MIT licensed.
+
+For the contest entries different licenses can be used, focus is on permissive open-source licenses:
+
+* FPGA source code: MIT or Apache-2
+* SCH/PCB design: MIT or CERN-OHL-P
+* Documentation: OLL (Open Love License) or MIT 
+* U-boot/Linux related files: GPL
+
