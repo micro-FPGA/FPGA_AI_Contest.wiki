@@ -14,4 +14,10 @@ I am done participating contests, it's time to organize one, this time doing it 
 # Past contests
 There have been no fully open FPGA related contests at all.
 
+Digilent organized FPGA contests but it was limited to students only.
+
+RISC-V org organized a contest but this was limited to RISC-V IP cores.
+
+HackaDay did organize contests but it was very hard to impossible to win with FPGA project.
+
 
