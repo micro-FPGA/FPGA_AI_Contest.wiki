@@ -8,7 +8,7 @@ A: No, if you prefer you can create a distribution archieve and give us a downlo
 A: Well, yes that's the point of the competition. It has to-do something with an FPGA.
 
 **Q: Do I have to buy something or use paid tools to win?**
-A: No purchase needed, reports. documentation and simulation results are sufficient.
+A: No purchase needed, reports, documentation and simulation results are sufficient.
 
 **Q: Do I get extra points if my design actually works on real FPGA board?**
 A: Yes. A jury member will try your bitstream on some FPGA board, see [wiki](https://github.com/micro-FPGA/FPGA_AI_Contest/wiki/Boards) for supported boards.
