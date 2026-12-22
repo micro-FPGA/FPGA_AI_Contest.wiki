@@ -4,6 +4,7 @@
 * DIPSY-40EX (TEG1015) Efinix Trion T20
 * MAX1000 Altera MAX10 10M08
 * CR00100 Altera MAX10
+* DIPSY-40XO Lattice XO4D - TBD
 * DIPSY-20XO Lattice XO4D - TBD
 * DIPSY-8XO Lattice XO4D - TBD
 * AXE5000 Altera Agilex-5E
