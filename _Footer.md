@@ -1,0 +1,1 @@
+![alt](https://github.com/micro-FPGA/FPGA_AI_Contest/blob/main/docs/fpga_ai_contest_2027_banner_1280x64.jpg)
