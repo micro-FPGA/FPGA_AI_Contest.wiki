@@ -2,5 +2,5 @@ You have a cool FPGA/AI related idea but have not the capabilities and/or time t
 
 Some other participant may take your idea and just do it, so your idea (dream) my come true without you doing it.
 
-The jury will look at the ideas and may award special prizes to the coolest idea(s).
+The jury will look at the ideas and may award special prizes to the coolest FPGA idea(s).
 
