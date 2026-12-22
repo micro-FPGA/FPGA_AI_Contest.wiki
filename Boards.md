@@ -10,3 +10,5 @@
 * AXC3000 Altera Agilex-3
 
 # Free boards
+There are some free boards to send out participants
+* CR00103+CR0045 Certus-NX board with APmemory OPI RAM adapter
