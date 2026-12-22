@@ -1,0 +1,2 @@
+# How to enter
+You need to notify the jury before deadline with link to your GitHub repo by making a posting [here](https://github.com/micro-FPGA/FPGA_AI_Contest/discussions/categories/contest-entries).
