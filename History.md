@@ -12,7 +12,7 @@ Once I was jury member for Digilent FPGA Contest.
 I am done participating in contests, it's time to organize one!
 
 # Past contests
-There have been no fully open FPGA related contests at all.
+There have been no fully open FPGA related contests at all (at least not known to us).
 
 Digilent organized FPGA contests but it was limited to students only.
 
