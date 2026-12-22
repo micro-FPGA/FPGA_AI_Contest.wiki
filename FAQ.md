@@ -2,7 +2,7 @@
 A: No, but you get extra points if you use it.
 
 **Q: Do I have to create GitHub account and repository?**
-A: No, if you prefer you can create a distribution archieve and give us a download link before the final deadline. We will create GitHub repo for your project under MicroFPGA organization account so that your projects remains accessible to the public.
+A: No, if you prefer you can create a distribution archieve and give us a download link before the final deadline. We will create GitHub repo for your project under MicroFPGA organization account so that your project remains accessible to the public.
 
 **Q: Do I have to use an FPGA?**
 A: Well, yes that's the point of the competition. It has to-do something with an FPGA.
