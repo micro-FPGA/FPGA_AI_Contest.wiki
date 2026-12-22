@@ -10,4 +10,4 @@ For the contest entries different licenses can be used, focus is on permissive o
 
 If you want to use other license, please open a discussion and describe your use case and desired license.
 
-All source files submitted should include copyright header with the License identifier.
+All source files submitted should include copyright header with the license identifier.
