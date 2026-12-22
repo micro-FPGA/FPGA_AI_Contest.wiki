@@ -1,1 +1,1 @@
-Rule #1, it has to-do something about FPGA or AI
+Rule #1, it has to-do something with FPGA or AI
