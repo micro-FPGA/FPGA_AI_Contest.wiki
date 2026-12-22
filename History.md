@@ -9,7 +9,7 @@ In 2018 I did take part in ARDF (Amateur Radio Direction Finding) world champion
 
 Once I was jury member for Digilent FPGA Contest.
 
-I am done participating in contests, it's time to organize one, this time doing it right.
+I am done participating in contests, it's time to organize one!
 
 # Past contests
 There have been no fully open FPGA related contests at all.
