@@ -1,8 +1,8 @@
 # List of boards the jury can verify your bitstream on:
 * DIPSY-40NX (TEL0025) Lattice Certus-NX - preferred target board
 * CR00103 Lattice Certus-NX
-* DIPSY-40EX Efinix Trion
-* MAX1000 Altera MAX10
+* DIPSY-40EX (TEG1015) Efinix Trion T20
+* MAX1000 Altera MAX10 10M08
 * CR00100 Altera MAX10
 * DIPSY-20XO Lattice XO4D - TBD
 * DIPSY-8XO Lattice XO4D - TBD
