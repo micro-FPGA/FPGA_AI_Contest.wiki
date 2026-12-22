@@ -1,19 +1,14 @@
-Q: Do I have to use AI?
-
+**Q: Do I have to use AI?**
 A: No, but you get extra points if you use it.
 
-Q: Do I have to create GitHub account and repository?
-
+**Q: Do I have to create GitHub account and repository?**
 A: No, if you prefer you can create a distribution archieve and give us a download link before the final deadline.
 
-Q: Do I have to use an FPGA?
-
+**Q: Do I have to use an FPGA?**
 A: Well, yes that's the point of the competition. It has to-do something with an FPGA.
 
-Q: Do I have to buy something or use paid tools to win?
-
+**Q: Do I have to buy something or use paid tools to win?**
 A: No purchase needed, reports. documentation and simulation results are sufficient.
 
-Q: Do I get extra points if my design actually works on real FPGA board?
-
+**Q: Do I get extra points if my design actually works on real FPGA board?**
 A: Yes. Some jury member will try your bitstream on some FPGA board, see [wiki](https://github.com/micro-FPGA/FPGA_AI_Contest/wiki/Boards) for supported boards.
