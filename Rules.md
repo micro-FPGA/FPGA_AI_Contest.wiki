@@ -2,5 +2,5 @@
 2. Submit by 31 October 2027, 23:59 CET. Winners are announced on 15 December 2027.
 3. Your entry must include all source files, build instructions and a README.
 4. If you used AI, describe which tools you used and what they did. Prompts or session logs help the jury.
-5. The work must be your own. Open-source code from others is fine if its license allows it and you credit the authors.
+5. The work must be your own; code made with AI tools counts as your own work. Open-source code from others is fine if its license allows it and you credit the authors.
 6. Jury members do not judge entries from their own company. The jury's decision is final.
