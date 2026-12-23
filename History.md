@@ -1,23 +1,21 @@
-# About me 
-I started with electronics in 1979 and been doing it ever since.
+# About me
+I started with electronics in 1979 and have been doing it ever since.
 
-In 2015 I did take part in Hackaday Contest with DIPSY FPGA board, did fly to Los Angeles and got a T-shirt.
+In 2015 I took part in the Hackaday contest with my DIPSY FPGA board, flew to Los Angeles and got a T-shirt.
 
-In 2018 I did take part in RISC-V contest and did win in the category smallest compliant RISC-V running Zephyr. I did fly to SF.
+In 2018 I took part in the RISC-V contest and won the category "smallest compliant RISC-V running Zephyr". I flew to San Francisco.
 
-In 2018 I did take part in ARDF (Amateur Radio Direction Finding) world championship in South Korea.
+In 2018 I also took part in the ARDF (Amateur Radio Direction Finding) world championship in South Korea.
 
-Once I was jury member for Digilent FPGA Contest.
+Once I was a jury member for the Digilent FPGA contest.
 
 I am done participating in contests, it's time to organize one!
 
 # Past contests
 Most FPGA contests are limited to one vendor, to students, or to one task. This one is open to any FPGA, any project and anyone.
 
-Digilent organized FPGA contests but it was limited to students only.
+Digilent organized FPGA contests, but only for students.
 
-RISC-V org organized a contest but this was limited to RISC-V IP cores.
+The RISC-V organization ran a contest, but only for RISC-V IP cores.
 
-HackaDay did organize contests but it was very hard to impossible to win with FPGA project.
-
-
+Hackaday ran contests too, but it was very hard, almost impossible, to win with an FPGA project.
