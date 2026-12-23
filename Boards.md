@@ -8,6 +8,7 @@
 * DIPSY-8XO Lattice XO4D - TBD
 * AXE5000 Altera Agilex-5E
 * AXC3000 Altera Agilex-3
+* TEG2000 with TE0703 Cologne Chip Gatemate
 
 # Free boards
 There are some free boards to be sent out to the participants
