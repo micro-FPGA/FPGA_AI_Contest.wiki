@@ -8,7 +8,7 @@ For the contest entries different licenses can be used, focus is on permissive o
 * Documentation: OLL (Open Love License) or MIT
 * U-boot/Linux related files: GPL
 
-Dual licensing Like MIT or commercial is OK.
+Dual licensing like MIT or commercial is OK.
 
 If you want to use other license, please open a discussion and describe your use case and desired license.
 
