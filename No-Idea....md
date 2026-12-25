@@ -6,4 +6,5 @@ Anything with an FPGA and Infineon USB 3.x controller and FPGA.
 # TLG The Last Gadget 
 Framework for the Last Gadget you ever need. FPGA based thing that has some communication interface and user I/O. This project requires both software and hardware work.
 
-# CrosslinkU-NX gadget.
+# CrossLinkU-NX gadget.
+A cool thing with Lattice CrossLinkU-NX
