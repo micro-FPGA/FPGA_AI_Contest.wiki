@@ -11,3 +11,9 @@ A cool thing with Lattice CrossLinkU-NX
 
 # Engine-V2
 Bytecode interpreter based RISC-V system.
+
+Developed from ground up new bytecode: 18 Bit wide code at least 4k words address. Implement in bytecode RV32IMA+SV32 MMU.
+
+
+
+
