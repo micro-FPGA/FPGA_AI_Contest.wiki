@@ -19,3 +19,6 @@ Implement PCM to DSD (Direct Stream Digital) conversion with 5th order modulator
 
 # Open source MPSSE
 Somewhat similar to FTDI MPSSE bytecode to manipulate bits. 
+
+# ULi based thing
+A thing that uses ULi as physical transmit channel.
