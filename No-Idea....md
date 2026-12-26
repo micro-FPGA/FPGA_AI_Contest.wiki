@@ -1,7 +1,7 @@
 You want take part of the contest but have no idea? Here some ideas too choose from:
 
 # FX5/10/20 thing
-Anything with an FPGA and Infineon USB 3.x controller and FPGA that is not video related. It may use video drivers but must implement some none video function. Like logic analyzer.
+Anything with an FPGA and Infineon USB 3.x controller and FPGA that is not video related. It may use video drivers but must implement some non video function. Like logic analyzer.
 
 # TLG The Last Gadget 
 Framework for the last gadget you ever need. FPGA based thing that has some communication interface and user I/O. This project requires both software and hardware work. The hardware must be better than Glasgow V2. Problems: windows drivers.
