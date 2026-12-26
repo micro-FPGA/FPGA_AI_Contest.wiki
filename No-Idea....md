@@ -7,7 +7,7 @@ Anything with an FPGA and Infineon USB 3.x controller and FPGA.
 Framework for the last gadget you ever need. FPGA based thing that has some communication interface and user I/O. This project requires both software and hardware work.
 
 # CrossLinkU-NX gadget.
-A cool thing with Lattice CrossLinkU-NX. Starting from 2026 the CrossLinkU-NX is supported by the free tools.
+A cool thing with Lattice CrossLinkU-NX. Starting from 2026 the CrossLinkU-NX is supported by the free tools. This could be poor man's TLG. Problems: windows drivers!
 
 # Engine-V2
 Bytecode interpreter based RISC-V system.
