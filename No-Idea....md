@@ -18,7 +18,7 @@ Developed from ground up new bytecode: 18 Bit wide code at least 4k words addres
 Implement PCM to DSD (Direct Stream Digital) conversion with 5th order modulator. I did try out DSD at 11Mhz bitrate using ft2232h fifo based DSD direct output. I used some host software tool to convert wave files to bitstream. The FPGA code was fifo receiver and serializer. As output I connected in-ear headphones to FPGA pins directly. The result was amazing quality. No noise or distortion, high dynamic range.
 
 # Open source MPSSE
-Somewhat similar to FTDI MPSSE bytecode to manipulate bits. 
+Somewhat similar to FTDI MPSSE bytecode to manipulate bits. Should work over different media, UART or Ethernet.
 
 # ULi based thing
 A thing that uses ULi as physical transmit channel.
